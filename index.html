@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CLONE SHARE — Tải Phiên Bản Mới Nhất (@ledinhlinh)</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+      background: radial-gradient(circle at top left, #1e3a8a 0%, #0f172a 45%, #020617 100%);
+      color: #f8fafc;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+    .card {
+      width: 100%;
+      max-width: 560px;
+      background: rgba(15, 23, 42, 0.78);
+      border: 1px solid rgba(148, 163, 184, 0.22);
+      border-radius: 20px;
+      padding: 36px 32px;
+      box-shadow: 0 25px 60px rgba(0, 0, 0, 0.55);
+      backdrop-filter: blur(14px);
+      text-align: center;
+    }
+    .badge {
+      display: inline-block;
+      background: rgba(37, 99, 235, 0.2);
+      border: 1px solid rgba(59, 130, 246, 0.45);
+      color: #93c5fd;
+      padding: 5px 14px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      margin-bottom: 16px;
+    }
+    h1 {
+      font-size: 32px;
+      font-weight: 800;
+      letter-spacing: -0.5px;
+      margin-bottom: 8px;
+      background: linear-gradient(90deg, #ffffff, #93c5fd);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .sub {
+      color: #94a3b8;
+      font-size: 14px;
+      margin-bottom: 26px;
+    }
+    .meta {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin-bottom: 26px;
+    }
+    .meta-box {
+      background: rgba(30, 41, 59, 0.65);
+      border: 1px solid rgba(148, 163, 184, 0.14);
+      border-radius: 12px;
+      padding: 12px 8px;
+    }
+    .meta-lbl { font-size: 11px; color: #94a3b8; text-transform: uppercase; letter-spacing: 0.5px; }
+    .meta-val { font-size: 15px; font-weight: 700; color: #f8fafc; margin-top: 4px; }
+    .btn {
+      display: block;
+      width: 100%;
+      padding: 15px 20px;
+      border-radius: 12px;
+      font-size: 15px;
+      font-weight: 700;
+      text-decoration: none;
+      transition: transform 0.15s ease, box-shadow 0.15s ease, background 0.15s ease;
+      margin-bottom: 12px;
+    }
+    .btn-primary {
+      background: linear-gradient(135deg, #2563eb, #1d4ed8);
+      color: #ffffff;
+      box-shadow: 0 10px 25px rgba(37, 99, 235, 0.4);
+    }
+    .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 14px 30px rgba(37, 99, 235, 0.55); }
+    .btn-secondary {
+      background: rgba(30, 41, 59, 0.85);
+      color: #e2e8f0;
+      border: 1px solid rgba(148, 163, 184, 0.25);
+    }
+    .btn-secondary:hover { background: rgba(51, 65, 85, 0.9); }
+    .notes {
+      text-align: left;
+      background: rgba(2, 6, 23, 0.55);
+      border: 1px solid rgba(148, 163, 184, 0.12);
+      border-radius: 12px;
+      padding: 14px 16px;
+      margin-top: 18px;
+      font-size: 13px;
+      color: #cbd5e1;
+      line-height: 1.6;
+      max-height: 160px;
+      overflow-y: auto;
+      white-space: pre-wrap;
+    }
+    .foot {
+      margin-top: 22px;
+      font-size: 12px;
+      color: #64748b;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="badge" id="verBadge">Đang tải thông tin phiên bản...</div>
+    <h1>CLONE SHARE</h1>
+    <p class="sub">Công cụ quản lý Facebook &amp; Instagram Business tự động — <strong>@ledinhlinh</strong></p>
+
+    <div class="meta">
+      <div class="meta-box">
+        <div class="meta-lbl">Phiên bản</div>
+        <div class="meta-val" id="verVal">—</div>
+      </div>
+      <div class="meta-box">
+        <div class="meta-lbl">Cập nhật</div>
+        <div class="meta-val" id="dateVal">—</div>
+      </div>
+      <div class="meta-box">
+        <div class="meta-lbl">Dung lượng</div>
+        <div class="meta-val" id="sizeVal">—</div>
+      </div>
+    </div>
+
+    <a id="btnZip" class="btn btn-primary" href="https://github.com/gho201453-wq/clone-share-updates/releases/latest/download/CLONE_SHARE_Portable.zip">
+      Tải xuống CLONE_SHARE_Portable.zip (Khuyên dùng)
+    </a>
+    <a id="btnExe" class="btn btn-secondary" href="https://github.com/gho201453-wq/clone-share-updates/releases/latest">
+      Xem trang GitHub Releases
+    </a>
+
+    <div class="notes" id="notesBox">Đang tải ghi chú cập nhật...</div>
+    <div class="foot">© ledinhlinh.cv — Hỗ trợ Windows 10 / 11 (64-bit)</div>
+  </div>
+
+  <script>
+    (async function () {
+      try {
+        const res = await fetch('https://api.github.com/repos/gho201453-wq/clone-share-updates/releases/latest');
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        const rel = await res.json();
+        const tag = rel.tag_name || 'Mới nhất';
+        document.getElementById('verBadge').textContent = 'Phiên bản mới nhất: ' + tag;
+        document.getElementById('verVal').textContent = tag;
+        if (rel.published_at) {
+          const d = new Date(rel.published_at);
+          document.getElementById('dateVal').textContent = d.toLocaleDateString('vi-VN');
+        }
+        const assets = rel.assets || [];
+        const zipAsset = assets.find(a => (a.name || '').toLowerCase().endsWith('.zip')) || assets[0];
+        if (zipAsset) {
+          document.getElementById('btnZip').href = zipAsset.browser_download_url;
+          document.getElementById('btnZip').textContent = 'Tải xuống ' + zipAsset.name;
+          if (zipAsset.size) {
+            document.getElementById('sizeVal').textContent = (zipAsset.size / (1024 * 1024)).toFixed(1) + ' MB';
+          }
+        }
+        document.getElementById('notesBox').textContent = (rel.body || 'Bản cập nhật ổn định mới nhất của CLONE SHARE.').trim();
+      } catch (e) {
+        document.getElementById('verBadge').textContent = 'CLONE SHARE — Sẵn sàng tải xuống';
+        document.getElementById('notesBox').textContent = 'Bấm nút bên trên để tải bản mới nhất trực tiếp từ máy chủ.';
+      }
+    })();
+  </script>
+</body>
+</html>
