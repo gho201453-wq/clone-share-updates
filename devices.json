@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 11:39:18",
+  "updated_at": "2026-12-17 11:44:07",
   "telemetry_url": "",
   "blocked_hwids": [],
   "devices": [
@@ -8,8 +8,8 @@
       "hostname": "Admin",
       "username": "Admin",
       "ip": "183.80.57.13",
-      "version": "1.0.15",
-      "last_seen": "2026-12-17 11:37:59",
+      "version": "1.0.17",
+      "last_seen": "2026-12-17 11:43:13",
       "status": "allowed",
       "note": ""
     }
