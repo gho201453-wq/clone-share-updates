@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 11:37:52",
+  "updated_at": "2026-12-17 11:38:11",
   "telemetry_url": "",
   "blocked_hwids": [
     "CS-5239ED8B0F59"
@@ -11,7 +11,7 @@
       "username": "Admin",
       "ip": "183.80.57.13",
       "version": "1.0.15",
-      "last_seen": "2026-12-17 11:33:05",
+      "last_seen": "2026-12-17 11:37:59",
       "status": "blocked",
       "note": ""
     }
