@@ -1,9 +1,7 @@
 {
-  "updated_at": "2026-12-17 11:44:17",
+  "updated_at": "2026-12-17 11:48:27",
   "telemetry_url": "",
-  "blocked_hwids": [
-    "CS-5239ED8B0F59"
-  ],
+  "blocked_hwids": [],
   "devices": [
     {
       "hwid": "CS-5239ED8B0F59",
@@ -12,7 +10,7 @@
       "ip": "183.80.57.13",
       "version": "1.0.17",
       "last_seen": "2026-12-17 11:43:13",
-      "status": "blocked",
+      "status": "allowed",
       "note": ""
     }
   ]
