@@ -1,0 +1,17 @@
+{
+  "updated_at": "2026-12-17 11:26:58",
+  "telemetry_url": "",
+  "blocked_hwids": [],
+  "devices": [
+    {
+      "hwid": "CS-5239ED8B0F59",
+      "hostname": "aa",
+      "username": "-",
+      "ip": "-",
+      "version": "-",
+      "last_seen": "2026-12-17 11:26:58",
+      "status": "allowed",
+      "note": "aa"
+    }
+  ]
+}
